@@ -1,4 +1,4 @@
-[![Tappo 宝箱助手 · Wuwa Tappo](https://github.com/user-attachments/assets/b9e6a5d3-8594-4c72-88c1-fce3850ab72d)](https://github.com/user-attachments/assets/b9e6a5d3-8594-4c72-88c1-fce3850ab72d)
+![Tappo 宝箱助手 · Wuwa Tappo](https://github.com/user-attachments/assets/b9e6a5d3-8594-4c72-88c1-fce3850ab72d)
 
 # Tappo 宝箱助手
 
@@ -7,9 +7,17 @@
 | 系统 | 下载与适用范围 |
 | --- | --- |
 | Windows 10 / 11 x64 | **[下载 v1.1.0 程序与图文指南](https://github.com/dust-maker/WuwaTappo-Assistant/releases/download/v1.1.0/TappoChestHelper-v1.1.0-win-x64.zip)** · [发布说明与校验值](https://github.com/dust-maker/WuwaTappo-Assistant/releases/tag/v1.1.0) |
-| macOS 13+ · Apple Silicon | **[Mac 预览版源码与使用指南](macOS/README.md)** · 面向[社区客户端](https://github.com/Last-emo-boy/wuwa-tappo-mac)，尚未实机验证 |
+| macOS 13+ · Apple Silicon | **[下载 Mac 预览版与离线指南](https://github.com/dust-maker/WuwaTappo-Assistant/releases/download/mac-v1.1.0-beta.1/TappoChestHelper-macOS-arm64.zip)** · [使用说明](macOS/README.md) · [版本与校验值](https://github.com/dust-maker/WuwaTappo-Assistant/releases/tag/mac-v1.1.0-beta.1) |
 
 **图片加载失败时**，解压 Windows 下载包，双击里面的 `首次使用.html` 即可离线查看全部 Windows 配图。下方文字也包含完整操作步骤。 [反馈问题](https://github.com/dust-maker/WuwaTappo-Assistant/issues)
+
+## Mac 预览版
+
+仅面向 M 系列 Mac 上的 [Wuwa Tappo 社区客户端](https://github.com/Last-emo-boy/wuwa-tappo-mac) 国服和国际服。已在 macOS 上完成编译与 69 项模拟检查，**尚未使用真实 Mac 桌宠验证领取**。应用为临时签名，未经 Apple 公证。可审阅[源码与构建说明](macOS/README.md)后自行构建。
+
+1. 解压后打开 `Guide.html`，把 `TappoChestHelper.app` 放入「应用程序」。在社区桌宠里登录，只运行一个客户端。
+2. 点击菜单栏的金色宝箱，先选择「检查辅助功能授权」，确认桌宠账号后再点「开始自动领取」。初始暂停，登录自启可选。
+3. 默认只检查可见桌宠。勾选双模式后，只有能读到桌宠自己的显隐菜单时才尝试唤出和恢复。无法识别时请手动显示桌宠。Mac 版不发送 F9。
 
 ## Windows 版
 
@@ -17,18 +25,18 @@
 
 > 这是独立开发的非官方工具。请先了解并遵守桌宠的使用规则。程序没有数字签名，启动时会申请管理员权限，以便与同样以管理员权限运行的桌宠交互。请核对下载来源和校验值，或自行审阅源码并构建。无需关闭任何系统防护。
 
-## 第一次使用
+### 第一次使用
 
 1. 打开官方 **Wuwa Tappo**，登录要领取奖励的账号，先让桌宠显示在屏幕上。
 2. 下载上面的 `win-x64.zip`，完整解压后双击 **TappoChestHelper.exe**。GitHub 自动生成的 Source code 压缩包用于自行编译。
 3. 看到「已识别 Wuwa Tappo」后，确认程序路径，选择领取模式。点击「开始自动领取」，在任务栏通知区域找金色宝箱。图标可能折叠在向上的小箭头里。
 4. 推荐首次把鼠标停在桌宠上几秒，让助手读取两个倒计时。之后可按自己的习惯显示或隐藏桌宠。
 
-<p align="center"><a href="https://github.com/user-attachments/assets/c23dad25-abc1-4be6-9598-0c382b71450b"><img src="https://github.com/user-attachments/assets/c23dad25-abc1-4be6-9598-0c382b71450b" width="520" alt="首次启动界面示例，已识别桌宠，选中显示和隐藏时都领取，登录自启未选中"></a></p>
+<p align="center"><img src="https://github.com/user-attachments/assets/c23dad25-abc1-4be6-9598-0c382b71450b" width="520" alt="首次启动界面示例，已识别桌宠，选中显示和隐藏时都领取，登录自启未选中"></p>
 
 图中使用示例安装目录。助手通过运行中的窗口、进程和产品信息定位桌宠，无需把程序放在某个固定盘符。要限定安装位置，请点「选择程序…」选中实际的 `WuwaTappo.exe`。点击「改用自动识别」可解除路径限制。
 
-## 两种领取模式
+### 两种领取模式
 
 | 你选择的模式 | 桌宠显示时 | 桌宠隐藏时 |
 | --- | --- | --- |
@@ -39,19 +47,19 @@
 
 原生隐藏会移除可点击的宝箱控件，因此第二种模式会让桌宠短暂出现几秒。没读到倒计时、断网、计数不足或手动领取时，预计检查时间可能有偏差。未能确认 F9 切换成功时，助手会回到仅显示模式。锁屏、睡眠、退出桌宠或未登录时无法保证领取。
 
-## 怎样匹配自己的账号
+### 怎样匹配自己的账号
 
 助手跟随桌宠**当前登录的账号**，不会核对或绑定某个 UID。桌宠账号由官方客户端管理。切换账号前，请先点托盘菜单中的「暂停自动领取」。在官方桌宠完成切换后，点「换号后重新识别」，清空上一个账号的计时和待确认状态，确认新账号无误后点「继续自动领取」。
 
-[![识别本机桌宠、开始领取和切换账号的操作图解](https://github.com/user-attachments/assets/fd059f49-ee52-4b20-a150-6c49d0d63c05)](https://github.com/user-attachments/assets/fd059f49-ee52-4b20-a150-6c49d0d63c05)
+![识别本机桌宠、开始领取和切换账号的操作图解](https://github.com/user-attachments/assets/fd059f49-ee52-4b20-a150-6c49d0d63c05)
 
-## 怎样确认已领取
+### 怎样确认已领取
 
 - 按[官方宝箱规则](https://download-wutheringwaves-wuwatappo.kurogames-global.com/download/en/)，每箱消耗 1000 次计数。助手不会代刷计数。两个槽位分别检查，同时就绪时逐个处理。
 - 点击金色宝箱，选择「查看本次领取记录」。「已调用」表示发出了点击请求。「观察到计数扣减」表示读到了约 1000 的计数下降。期间正常键鼠输入可能让净变化略小，实际物品以官方背包为准。
 - 助手通过 Windows UI Automation 调用宝箱按钮，不移动鼠标，不根据屏幕坐标盲点。未发现有效按钮、计数不明或存在多个匹配窗口时会跳过。助手本身不访问奖励接口、不向外上传数据，也不修改官方程序。
 
-## 常见问题
+### 常见问题
 
 | 情况 | 处理办法 |
 | --- | --- |
@@ -62,7 +70,7 @@
 | 找不到金色图标 | 展开任务栏通知区域。若已有旧版在运行，先从旧版托盘退出，避免重复运行。 |
 | 程序升级后无法识别 | 先暂停助手。反馈时附上桌宠版本、Windows 版本和脱敏后的状态文字，请勿提交账号资料或完整桌面截图。 |
 
-## 登录自启与移除
+### 登录自启与移除
 
 默认不安装、不添加启动项。临时运行时，当前记录和预计检查时间只保留在内存中。
 
@@ -70,7 +78,7 @@
 
 要移除助手，先在托盘菜单取消「安装并在登录 Windows 后启动」，再选「退出助手」。删除解压目录及上面属于自己的助手目录即可。无需删除 Wuwa Tappo。
 
-## 从源码构建
+### 从源码构建 Windows 版
 
 在 Windows x64 下使用系统自带的 .NET Framework 编译器。在仓库目录中用 PowerShell 运行以下命令。
 
