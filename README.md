@@ -1,4 +1,4 @@
-[![Tappo 宝箱助手 · Wuwa Tappo](https://raw.githubusercontent.com/dust-maker/WuwaTappo-Assistant/main/docs/hero.png)](https://raw.githubusercontent.com/dust-maker/WuwaTappo-Assistant/main/docs/hero.png)
+[![Tappo 宝箱助手 · Wuwa Tappo](https://github.com/user-attachments/assets/b9e6a5d3-8594-4c72-88c1-fce3850ab72d)](https://github.com/user-attachments/assets/b9e6a5d3-8594-4c72-88c1-fce3850ab72d)
 
 # Tappo 宝箱助手
 
@@ -7,7 +7,7 @@
 | 系统 | 下载与适用范围 |
 | --- | --- |
 | Windows 10 / 11 x64 | **[下载 v1.1.0 程序与图文指南](https://github.com/dust-maker/WuwaTappo-Assistant/releases/download/v1.1.0/TappoChestHelper-v1.1.0-win-x64.zip)** · [发布说明与校验值](https://github.com/dust-maker/WuwaTappo-Assistant/releases/tag/v1.1.0) |
-| macOS | 正在适配 [Apple Silicon 社区客户端](https://github.com/Last-emo-boy/wuwa-tappo-mac)。请勿在 Mac 上打开 Windows 安装包。 |
+| macOS 13+ · Apple Silicon | **[Mac 预览版源码与使用指南](macOS/README.md)** · 面向[社区客户端](https://github.com/Last-emo-boy/wuwa-tappo-mac)，尚未实机验证 |
 
 **图片加载失败时**，解压 Windows 下载包，双击里面的 `首次使用.html` 即可离线查看全部 Windows 配图。下方文字也包含完整操作步骤。 [反馈问题](https://github.com/dust-maker/WuwaTappo-Assistant/issues)
 
@@ -24,7 +24,7 @@
 3. 看到「已识别 Wuwa Tappo」后，确认程序路径，选择领取模式。点击「开始自动领取」，在任务栏通知区域找金色宝箱。图标可能折叠在向上的小箭头里。
 4. 推荐首次把鼠标停在桌宠上几秒，让助手读取两个倒计时。之后可按自己的习惯显示或隐藏桌宠。
 
-<p align="center"><a href="https://raw.githubusercontent.com/dust-maker/WuwaTappo-Assistant/main/docs/windows-setup.png"><img src="https://raw.githubusercontent.com/dust-maker/WuwaTappo-Assistant/main/docs/windows-setup.png" width="520" alt="首次启动界面示例，已识别桌宠，选中显示和隐藏时都领取，登录自启未选中"></a></p>
+<p align="center"><a href="https://github.com/user-attachments/assets/c23dad25-abc1-4be6-9598-0c382b71450b"><img src="https://github.com/user-attachments/assets/c23dad25-abc1-4be6-9598-0c382b71450b" width="520" alt="首次启动界面示例，已识别桌宠，选中显示和隐藏时都领取，登录自启未选中"></a></p>
 
 图中使用示例安装目录。助手通过运行中的窗口、进程和产品信息定位桌宠，无需把程序放在某个固定盘符。要限定安装位置，请点「选择程序…」选中实际的 `WuwaTappo.exe`。点击「改用自动识别」可解除路径限制。
 
@@ -43,7 +43,7 @@
 
 助手跟随桌宠**当前登录的账号**，不会核对或绑定某个 UID。桌宠账号由官方客户端管理。切换账号前，请先点托盘菜单中的「暂停自动领取」。在官方桌宠完成切换后，点「换号后重新识别」，清空上一个账号的计时和待确认状态，确认新账号无误后点「继续自动领取」。
 
-[![识别本机桌宠、开始领取和切换账号的操作图解](https://raw.githubusercontent.com/dust-maker/WuwaTappo-Assistant/main/docs/guide.png)](https://raw.githubusercontent.com/dust-maker/WuwaTappo-Assistant/main/docs/guide.png)
+[![识别本机桌宠、开始领取和切换账号的操作图解](https://github.com/user-attachments/assets/fd059f49-ee52-4b20-a150-6c49d0d63c05)](https://github.com/user-attachments/assets/fd059f49-ee52-4b20-a150-6c49d0d63c05)
 
 ## 怎样确认已领取
 
