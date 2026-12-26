@@ -1,10 +1,17 @@
-![Tappo 宝箱助手 · Wuwa Tappo Windows](docs/hero.svg)
+[![Tappo 宝箱助手 · Wuwa Tappo](https://raw.githubusercontent.com/dust-maker/WuwaTappo-Assistant/main/docs/hero.png)](https://raw.githubusercontent.com/dust-maker/WuwaTappo-Assistant/main/docs/hero.png)
 
 # Tappo 宝箱助手
 
-让 Wuwa Tappo 在显示或隐藏时自动领取两个槽位的宝箱。助手会识别当前 Windows 桌面上的官方桌宠，等宝箱按钮可用且计数足够时再点击。**不需要向助手提供账号、密码、UID 或登录令牌。**
+识别正在运行的 Wuwa Tappo，等宝箱可用且计数足够时，逐个领取两个槽位的奖励。助手跟随桌宠当前登录的账号，**无需提供账号、密码、UID 或登录令牌**。
 
-**[下载 Windows x64 版](https://github.com/dust-maker/WuwaTappo-Assistant/releases/download/v1.1.0/TappoChestHelper-v1.1.0-win-x64.zip)**　·　[发布说明和校验值](https://github.com/dust-maker/WuwaTappo-Assistant/releases/latest)　·　[反馈问题](https://github.com/dust-maker/WuwaTappo-Assistant/issues)
+| 系统 | 下载与适用范围 |
+| --- | --- |
+| Windows 10 / 11 x64 | **[下载 v1.1.0 程序与图文指南](https://github.com/dust-maker/WuwaTappo-Assistant/releases/download/v1.1.0/TappoChestHelper-v1.1.0-win-x64.zip)** · [发布说明与校验值](https://github.com/dust-maker/WuwaTappo-Assistant/releases/tag/v1.1.0) |
+| macOS | 正在适配 [Apple Silicon 社区客户端](https://github.com/Last-emo-boy/wuwa-tappo-mac)。请勿在 Mac 上打开 Windows 安装包。 |
+
+**图片加载失败时**，解压 Windows 下载包，双击里面的 `首次使用.html` 即可离线查看全部 Windows 配图。下方文字也包含完整操作步骤。 [反馈问题](https://github.com/dust-maker/WuwaTappo-Assistant/issues)
+
+## Windows 版
 
 适用于 Windows 10 / 11 x64，使用系统的 .NET Framework 4.8。已在 Windows 上验证 Wuwa Tappo 国服 1.0.6 的窗口识别。其他地区、旧版或新版的界面结构可能不同。
 
@@ -17,7 +24,7 @@
 3. 看到「已识别 Wuwa Tappo」后，确认程序路径，选择领取模式。点击「开始自动领取」，在任务栏通知区域找金色宝箱。图标可能折叠在向上的小箭头里。
 4. 推荐首次把鼠标停在桌宠上几秒，让助手读取两个倒计时。之后可按自己的习惯显示或隐藏桌宠。
 
-<p align="center"><img src="docs/setup.png" width="520" alt="首次启动界面示例，已识别桌宠，选中显示和隐藏时都领取，登录自启未选中"></p>
+<p align="center"><a href="https://raw.githubusercontent.com/dust-maker/WuwaTappo-Assistant/main/docs/windows-setup.png"><img src="https://raw.githubusercontent.com/dust-maker/WuwaTappo-Assistant/main/docs/windows-setup.png" width="520" alt="首次启动界面示例，已识别桌宠，选中显示和隐藏时都领取，登录自启未选中"></a></p>
 
 图中使用示例安装目录。助手通过运行中的窗口、进程和产品信息定位桌宠，无需把程序放在某个固定盘符。要限定安装位置，请点「选择程序…」选中实际的 `WuwaTappo.exe`。点击「改用自动识别」可解除路径限制。
 
@@ -36,7 +43,7 @@
 
 助手跟随桌宠**当前登录的账号**，不会核对或绑定某个 UID。桌宠账号由官方客户端管理。切换账号前，请先点托盘菜单中的「暂停自动领取」。在官方桌宠完成切换后，点「换号后重新识别」，清空上一个账号的计时和待确认状态，确认新账号无误后点「继续自动领取」。
 
-![识别本机桌宠、开始领取和切换账号的操作图解](docs/guide.svg)
+[![识别本机桌宠、开始领取和切换账号的操作图解](https://raw.githubusercontent.com/dust-maker/WuwaTappo-Assistant/main/docs/guide.png)](https://raw.githubusercontent.com/dust-maker/WuwaTappo-Assistant/main/docs/guide.png)
 
 ## 怎样确认已领取
 
