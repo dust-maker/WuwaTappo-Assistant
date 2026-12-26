@@ -1,0 +1,17 @@
+/bin/
+/dist/
+*.exe
+*.pdb
+*.lnk
+*.log
+*.zip
+*.user
+*.suo
+.vs/
+**/obj/
+**/__pycache__/
+timers.txt
+options.txt
+助手日志.txt
+Thumbs.db
+.DS_Store

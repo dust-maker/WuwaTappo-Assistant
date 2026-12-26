@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="738" viewBox="0 0 960 738" role="img" aria-labelledby="title desc">
+  <title id="title">首次使用和切换账号示意</title>
+  <desc id="desc">在官方桌宠中登录，双击 TappoChestHelper.exe 检查识别结果，再开始自动领取。切换账号前先暂停，切换后回助手重新识别。</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2=".4">
+      <stop stop-color="#101f39"/>
+      <stop offset="1" stop-color="#193653"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#fff6b0"/>
+      <stop offset="1" stop-color="#ffb334"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="738" fill="url(#paper)" rx="26"/>
+  <path d="M0 560h960v152q0 26-26 26H26Q0 738 0 712Z" fill="#224664"/>
+  <path d="M146 187h764M146 373h764" stroke="#41617d" stroke-width="1.5"/>
+  <path d="M79 91v375" stroke="#77a0bd" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+  <g fill="#ffdc76">
+    <circle cx="79" cy="88" r="34"/>
+    <circle cx="79" cy="274" r="34"/>
+    <circle cx="79" cy="460" r="34"/>
+  </g>
+
+  <g font-family="Microsoft YaHei UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+    <g font-size="37" font-weight="bold" text-anchor="middle" fill="#132947">
+      <text x="79" y="101">1</text>
+      <text x="79" y="287">2</text>
+      <text x="79" y="473">3</text>
+    </g>
+    <g font-size="39" font-weight="bold" fill="#fffaf2">
+      <text x="148" y="77">在官方桌宠登录自己的账号</text>
+      <text x="148" y="263">双击 TappoChestHelper.exe</text>
+      <text x="148" y="449">点击「开始自动领取」</text>
+    </g>
+    <g font-size="31" fill="#c5dcef">
+      <text x="148" y="134">无需向助手提供账号或密码。</text>
+      <text x="148" y="320">确认助手已识别正在运行的桌宠。</text>
+      <text x="148" y="506">点系统托盘的金色宝箱即可管理。</text>
+    </g>
+    <text x="148" y="623" fill="#ffdd80" font-size="34" font-weight="bold">切换账号</text>
+    <g font-size="30" fill="#f4f8fb">
+      <text x="148" y="672">先暂停助手，在官方桌宠中切换账号。</text>
+      <text x="148" y="713">回到助手，点击「换号后重新识别」。</text>
+    </g>
+  </g>
+
+  <g stroke="#badcf0" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(753 34)">
+      <rect x="6" y="5" width="133" height="103" rx="14" fill="#254965"/>
+      <path d="M7 30h131"/>
+      <path d="M22 18h1m12 0h1" stroke="#ffdd80" stroke-width="6"/>
+      <circle cx="65" cy="58" r="13" fill="#badcf0"/>
+      <path d="M40 92q3-15 25-15t25 15" fill="#badcf0"/>
+      <circle cx="126" cy="89" r="28" fill="#82e3c2" stroke="#173350" stroke-width="6"/>
+      <path d="m115 89 7 7 15-16" fill="none" stroke="#103e47" stroke-width="6"/>
+    </g>
+    <g transform="translate(754 215)">
+      <path d="M36 4H88l32 32v74q0 12-12 12H36q-12 0-12-12V16Q24 4 36 4Z" fill="#244b69"/>
+      <path d="M88 4v22q0 10 10 10h22" fill="#547c99"/>
+      <path d="M48 38h17M48 59h40M48 80h18"/>
+      <circle cx="113" cy="83" r="27" stroke="#173350" stroke-width="12" fill="#254965"/>
+      <path d="m133 104 17 17" stroke="#ffce57" stroke-width="10"/>
+      <circle cx="113" cy="83" r="27" stroke="#ffdc76" stroke-width="6" fill="#254965"/>
+      <path d="M100 81q1-9 11-11" stroke="#fff6ba" fill="none"/>
+    </g>
+    <g transform="translate(752 402)">
+      <rect x="0" y="35" width="158" height="70" rx="16" fill="#254965"/>
+      <path d="m17 76 12-12 12 12" fill="none"/>
+      <g stroke="#0e233e" stroke-width="5">
+        <rect x="65" y="61" width="74" height="35" rx="6" fill="#f8a42a"/>
+        <path d="M62 66V54q0-17 18-17h44q18 0 18 17v12Z" fill="url(#gold)"/>
+        <path d="M80 41v22m44-22v22M80 69v23m44-23v23" stroke="#fff1a2" stroke-width="6"/>
+        <rect x="91" y="57" width="22" height="23" rx="4" fill="#ffee9e"/>
+        <path d="M102 66v5" stroke-width="6"/>
+      </g>
+      <path d="M133 6q1 13 14 15-13 2-14 15-2-13-15-15 13-2 15-15Z" fill="#ffdd80" stroke="none"/>
+    </g>
+    <g transform="translate(78 612)" fill="none" stroke="#ffdd80" stroke-width="5">
+      <path d="M-23-8h46L12-19M23 8h-46l11 11"/>
+    </g>
+  </g>
+</svg>
