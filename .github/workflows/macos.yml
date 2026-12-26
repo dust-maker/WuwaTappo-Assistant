@@ -1,0 +1,50 @@
+name: Build Mac helper
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'macOS/**'
+      - '.github/workflows/macos.yml'
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Publish Mac beta after all checks pass'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  mac:
+    runs-on: macos-15
+    timeout-minutes: 10
+    steps:
+      - name: Check out the exact public revision
+        run: |
+          git init -q
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git fetch --depth=1 origin "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+      - name: Test, build and verify the app
+        run: bash macOS/build.sh
+  preview:
+    needs: mac
+    if: github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/main' && github.repository == 'dust-maker/WuwaTappo-Assistant'
+    runs-on: macos-15
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Build the verified revision for release
+        run: |
+          git init -q
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git fetch --depth=1 origin "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          bash macOS/build.sh
+      - name: Publish the tested preview only when explicitly requested
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create mac-v1.1.0-beta.1 --prerelease --target "$GITHUB_SHA" \
+            --title 'Tappo 宝箱助手 · macOS 预览版 1.1.0 beta 1' \
+            --notes-file macOS/RELEASE.md dist/TappoChestHelper-macOS-arm64.zip dist/SHA256-macOS.txt
